@@ -1,6 +1,6 @@
-### Webshop Shipping
+### Custom Webshop Shipping
 
-Shipping
+Custom Webshop Shipping
 
 ### Installation
 

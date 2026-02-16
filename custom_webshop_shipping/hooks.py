@@ -1,8 +1,8 @@
 app_name = "custom_webshop_shipping"
-app_title = "Webshop Shipping"
-app_publisher = "BK"
-app_description = "Shipping"
-app_email = "BK@gmail.com"
+app_title = "Custom Webshop Shipping"
+app_publisher = "bk"
+app_description = "Custom Webshop Shipping"
+app_email = "bk@gmail.com"
 app_license = "mit"
 
 # Apps
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "custom_webshop_shipping",
 # 		"logo": "/assets/custom_webshop_shipping/logo.png",
-# 		"title": "Webshop Shipping",
+# 		"title": "Custom Webshop Shipping",
 # 		"route": "/custom_webshop_shipping",
 # 		"has_permission": "custom_webshop_shipping.api.permission.has_app_permission"
 # 	}

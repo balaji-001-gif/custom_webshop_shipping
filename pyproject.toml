@@ -1,9 +1,9 @@
 [project]
 name = "custom_webshop_shipping"
 authors = [
-    { name = "BK", email = "BK@gmail.com"}
+    { name = "bk", email = "bk@gmail.com"}
 ]
-description = "Shipping"
+description = "Custom Webshop Shipping"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
