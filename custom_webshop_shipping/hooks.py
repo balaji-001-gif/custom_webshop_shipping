@@ -1,7 +1,7 @@
 app_name = "custom_webshop_shipping"
 app_title = "Custom Webshop Shipping"
 app_publisher = "bk"
-app_description = "Custom Webshop Shipping"
+app_description = "Auto-apply shipping rules in webshop"
 app_email = "bk@gmail.com"
 app_license = "mit"
 

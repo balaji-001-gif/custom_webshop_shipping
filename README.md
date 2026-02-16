@@ -1,6 +1,6 @@
 ### Custom Webshop Shipping
 
-Custom Webshop Shipping
+Auto-apply shipping rules in webshop
 
 ### Installation
 

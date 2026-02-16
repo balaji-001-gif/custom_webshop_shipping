@@ -3,7 +3,7 @@ name = "custom_webshop_shipping"
 authors = [
     { name = "bk", email = "bk@gmail.com"}
 ]
-description = "Custom Webshop Shipping"
+description = "Auto-apply shipping rules in webshop"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
